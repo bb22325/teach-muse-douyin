@@ -38,6 +38,7 @@ These routes avoid the whole-page chat panel that soft-blocks most often. They d
 4. **Whole-page chat last:** /chat is the most blocked surface. One attempt per run.
 5. **Manual-open handoff:** open the cloud browser for the user, they click the conversation once, then reply in that same session and verify the bubble exists before reporting sent.
 6. **Streak check:** a day counts only when our own message was sent that day, verified in the conversation, not from list timestamps.
+7. **Search soft-block:** repeated search/card clicks trigger the block. Open results by direct URL once, cool down 60s between attempts, share immediately when the panel opens before the page auto-advances. Product cards: share arrow is top-right of the product card.
 
 ## Browse a batch, then curate
 

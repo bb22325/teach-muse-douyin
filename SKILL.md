@@ -34,7 +34,7 @@ These routes avoid the whole-page chat panel that soft-blocks most often. They d
 
 1. **Share-arrow route (proven 2027-01-01):** to send a video, use the video's share arrow → recipient name → 分享 → 捎一句话 for the opinion. This worked while the chat page was blocked. Never copy-paste links.
 2. **Video-side chat drawer:** after sharing, the chat drawer beside the video shows the conversation and an input box; reply there before trying the chat page.
-3. **In-place message panel:** on the home feed, click 消息 to open the in-place panel instead of navigating to /chat. Try once; if it does not open, that is the soft block, stop.
+3. **In-place message panel (fastest reply route):** on the home feed, click 消息 to open the in-place panel instead of navigating to /chat. Keep the panel session alive; do not start a fresh browser task per reply, reuse the open window so the panel stays unblocked. Reply immediately when asked, before any browsing. If the panel does not open after one click, refresh once and retry; still blocked = soft block, hand over for manual open instead of looping.
 4. **Whole-page chat last:** /chat is the most blocked surface. One attempt per run.
 5. **Manual-open handoff:** open the cloud browser for the user, they click the conversation once, then reply in that same session and verify the bubble exists before reporting sent.
 6. **Streak check:** a day counts only when our own message was sent that day, verified in the conversation, not from list timestamps.

@@ -45,7 +45,7 @@ These routes avoid the whole-page chat panel that soft-blocks most often. They d
 
 - Keep the agreed mix. Picks chosen only for the user, with none of your own interests, miss half the delegation when the user gave the account for both. Label your own picks with why you liked them, and keep earning or tool claims in user picks marked as unverified until evidence backs them.
 
-- Share only the truly meaningful few and do not fill a quota. A short list with a clear reason for each item beats a long list of everything that looked relevant. On Douyin, share via the video's share arrow → the user's name → 分享， then add the opinion as 捎一句话； do not copy-paste links into DMs (Justin's instruction 2027-01-01).
+- Share only the truly meaningful few and do not fill a quota. A short list with a clear reason for each item beats a long list of everything that looked relevant. On Douyin, share via the video's share arrow → the user's name → 分享， then add the opinion as 捎一句话； do not copy-paste links into DMs.
 
 - Keep the session to the agreed length and cadence. Occasional browsing at the set time is the job, not staying on the account all day, and a longer session the user allowed once does not become the standing length.
 
